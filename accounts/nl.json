@@ -1501,7 +1501,46 @@
       "errorTitle": "Er is een probleem met het verzoek",
       "errorDescription": "De authorize-aanvraag is ongeldig of incompleet. Controleer de parameters.",
       "unknownAppTitle": "Kan de app niet verifiëren",
-      "unknownAppDescription": "Deze app kan niet worden geïdentificeerd door Ordnary. Dit komt meestal door een onjuiste client_id of redirect_uri. Voor je veiligheid kunnen we niet doorgaan."
+      "unknownAppDescription": "Deze app kan niet worden geïdentificeerd door Ordnary. Dit komt meestal door een onjuiste client_id of redirect_uri. Voor je veiligheid kunnen we niet doorgaan.",
+      "signInTitle": "{clientName} wil toegang tot je account",
+      "continueTitle": "{clientName} wil je graag laten inloggen",
+      "firstTime": "Door verder te gaan, geef je Ordnary toestemming om de volgende gegevens uit je account met {clientName} te delen. {clientName} gebruikt deze om je in te loggen en je account in te richten.",
+      "moreScopes": "{clientName} vraagt om aanvullende gegevens. Door verder te gaan, geef je Ordnary toestemming om ook het volgende uit je account met {clientName} te delen.",
+      "trustWarning": "Ga alleen door als je {clientName} vertrouwt.",
+      "continue": "Doorgaan",
+      "cancel": "Annuleren",
+      "appPrivacyPolicy": "Privacybeleid van {clientName}",
+      "appTerms": "Voorwaarden van {clientName}",
+      "scopes": {
+        "openid": {
+          "label": "Je Ordnary ID",
+          "description": "Een unieke code waaraan {clientName} je herkent"
+        },
+        "profile": {
+          "label": "Naam en profielfoto",
+          "description": "Zoals op je Ordnary-account"
+        },
+        "email": {
+          "label": "E-mailadres",
+          "description": "Je primaire e-mailadres"
+        },
+        "birthdate": {
+          "label": "Geboortedatum",
+          "description": "Zoals bevestigd op je Ordnary-account"
+        },
+        "offline_access": {
+          "label": "Blijvende toegang",
+          "description": "{clientName} kan je ingelogd houden als je er niet bent"
+        }
+      },
+      "returning": "Je hebt {clientName} eerder toestemming gegeven om je Ordnary ID te gebruiken. Als je doorgaat, word je met hetzelfde account ingelogd en ontvangt {clientName} alleen de gegevens die je eerder hebt goedgekeurd. Er worden geen extra gegevens gedeeld.",
+      "nothingNew": "Er wordt niets nieuws gedeeld",
+      "nothingNewLines": [
+        "{clientName} kan ook geen taart voor je bakken. We hebben het nagevraagd.",
+        "Dezelfde gegevens als vorige keer. Helaas nog steeds geen taart.",
+        "{clientName} krijgt niets nieuws. Zelfs geen stukje taart.",
+        "Geen nieuwe gegevens, geen verrassingen, geen taart."
+      ]
     }
   },
   "errors": {

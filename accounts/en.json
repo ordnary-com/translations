@@ -1501,7 +1501,46 @@
       "errorTitle": "There's a problem with the request",
       "errorDescription": "The authorization request is invalid or incomplete. Please check the parameters.",
       "unknownAppTitle": "Unable to verify application",
-      "unknownAppDescription": "This app cannot be identified by Ordnary. This is usually due to an incorrect client_id or redirect_uri. For your security, we cannot proceed."
+      "unknownAppDescription": "This app cannot be identified by Ordnary. This is usually due to an incorrect client_id or redirect_uri. For your security, we cannot proceed.",
+      "signInTitle": "{clientName} would like to access your account",
+      "continueTitle": "{clientName} would like to sign you in",
+      "firstTime": "By continuing, you allow Ordnary to share the following information from your account with {clientName}. {clientName} will use it to sign you in and set up your account.",
+      "moreScopes": "{clientName} is requesting additional information. By continuing, you allow Ordnary to also share the following from your account with {clientName}.",
+      "trustWarning": "Only continue if you trust {clientName}.",
+      "continue": "Continue",
+      "cancel": "Cancel",
+      "appPrivacyPolicy": "{clientName}'s privacy policy",
+      "appTerms": "{clientName}'s terms of service",
+      "scopes": {
+        "openid": {
+          "label": "Your Ordnary ID",
+          "description": "A unique identifier so {clientName} can recognise you"
+        },
+        "profile": {
+          "label": "Name and profile picture",
+          "description": "As shown on your Ordnary account"
+        },
+        "email": {
+          "label": "Email address",
+          "description": "Your primary email address"
+        },
+        "birthdate": {
+          "label": "Date of birth",
+          "description": "As confirmed on your Ordnary account"
+        },
+        "offline_access": {
+          "label": "Continued access",
+          "description": "{clientName} can keep you signed in while you're away"
+        }
+      },
+      "returning": "You have previously authorized {clientName} to use your Ordnary ID. If you continue, you will be signed in with the same account, and {clientName} will only receive the information you approved before. No additional details will be shared.",
+      "nothingNew": "Nothing new will be shared",
+      "nothingNewLines": [
+        "{clientName} also can't bake you a cake. We checked.",
+        "Same details as last time. Sadly, still no cake.",
+        "{clientName} gets nothing new. Not even a slice of cake.",
+        "No new details, no surprises, no cake."
+      ]
     }
   },
   "errors": {
