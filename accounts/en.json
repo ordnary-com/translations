@@ -158,12 +158,14 @@
       "recoveryCodeEntry": "Confirm your account",
       "resetPassword": "Create a new password",
       "passwordEntry": "Enter your password",
-      "identifierLookup": "What's your email?",
+      "identifierLookup": "What's your mobile number or email?",
       "signIn": "Sign in",
-      "mfaCodeEntry": "Enter your verification code"
+      "mfaCodeEntry": "Enter your verification code",
+      "loginCodeEntrySms": "Check your phone",
+      "editPhone": "What's your mobile number?"
     },
     "descriptions": {
-      "identifierLookup": "Enter your email to log into an account or create a new one.",
+      "identifierLookup": "Enter your mobile number or email to log into an account or create a new one.",
       "passwordEntry": "To log in, enter the password associated with {identifier}.",
       "accountNotFound": "We can't find an Ordnary account for {email}. You may not have created one yet. If you have created one, it may be using a different identifier.",
       "registrationName": "This name will be used for account recovery and communications about your account. It isn't visible to the public.",
@@ -175,7 +177,11 @@
       "loginCodeEntry": "To log in, enter the code we sent to {identifier}. You may need to check your spam or social mail folder.",
       "recoveryCodeEntry": "We've sent a code to {identifier}. Enter that code to confirm your account.",
       "resetPassword": "You'll use this password to log into your Ordnary Account. Use at least 6 letters and numbers.",
-      "mfaCodeEntry": "Enter the 6-digit code from your authenticator app to continue."
+      "mfaCodeEntry": "Enter the 6-digit code from your authenticator app to continue.",
+      "loginCodeEntrySms": "To log in, enter the code we sent by text message to {identifier}.",
+      "verifyPhoneCode": "Enter the 6-digit code we sent by text message to {identifier} to confirm your account.",
+      "recoveryCodeEntrySms": "We've sent a code by text message to {identifier}. Enter that code to confirm your account.",
+      "editPhone": "Enter the mobile number where you can be contacted. This number will be used for login and account management, and isn't visible to the public."
     },
     "buttons": {
       "createNewAccount": "Create new account",
@@ -212,7 +218,9 @@
       "showPassword": "Show password",
       "hidePassword": "Hide password",
       "clearInput": "Clear input",
-      "recoveryCode": "Recovery code"
+      "recoveryCode": "Recovery code",
+      "emailOrPhone": "Mobile number or email",
+      "phone": "Mobile number"
     },
     "links": {
       "whyNeedBirthday": "Why do I need to provide my date of birth?",
@@ -221,7 +229,9 @@
       "noAccessEmail": "No longer have access to this email address?",
       "termsOfService": "Terms of Service",
       "privacyPolicy": "Privacy Policy",
-      "cookiePolicy": "Cookie Policy"
+      "cookiePolicy": "Cookie Policy",
+      "editPhone": "Edit mobile number",
+      "noAccessPhone": "No longer have access to this number?"
     },
     "messages": {
       "nameHelp": "Using your real name makes it easier to recover your account if you lose access.",
@@ -247,7 +257,8 @@
       "emailInvalid": "Please enter a valid email address.",
       "displayNameMin": "Display name must be at least 2 characters.",
       "resetTokenRequired": "Reset token is required.",
-      "verificationTokenRequired": "Verification token is required."
+      "verificationTokenRequired": "Verification token is required.",
+      "phoneInvalid": "Please enter a valid mobile number. Numbers from another country need the country code, like +44."
     },
     "errors": {
       "invalidInput": "Invalid input.",
@@ -284,7 +295,8 @@
       "permanentEmailRequired": "Use a permanent email address.",
       "recoveryFileInvalid": "This recovery file doesn't work. It may have been replaced by a newer one or removed.",
       "passkeyFailed": "Signing in with a passkey didn't work. Try again, or continue with your email.",
-      "passwordTooWeak": "Choose a password that meets all the requirements below."
+      "passwordTooWeak": "Choose a password that meets all the requirements below.",
+      "registrationPhoneExists": "An account with this mobile number already exists."
     },
     "months": [
       "January",
@@ -656,7 +668,7 @@
         "delete": "Remove email address",
         "deleteFailed": "We couldn't remove this email address.",
         "deleted": "Email address removed",
-        "addTitle": "Add an email address",
+        "addTitle": "Add a mobile number or email address",
         "addSubtitle": "We use this email address across your accounts in the Account Center to personalize your experience.",
         "learnMore": "Learn more",
         "emailLabel": "Email address",
@@ -669,7 +681,15 @@
         "unverifiedNotice": "Verify this email address first. Then you can make it your primary email address.",
         "makePrimary": "Make primary email address",
         "madePrimary": "Primary email address updated",
-        "makePrimaryFailed": "We couldn't change your primary email address."
+        "makePrimaryFailed": "We couldn't change your primary email address.",
+        "emailOrPhoneLabel": "Mobile number or email",
+        "codeTitle": "Enter the confirmation code",
+        "codeSubtitle": "Enter the 6-digit code we sent by text message to {number}.",
+        "codeLabel": "Confirmation code",
+        "phoneAdded": "Mobile number added",
+        "deletePhone": "Remove mobile number",
+        "makePrimaryPhone": "Make primary mobile number",
+        "phonePrimaryNotice": "This is your primary mobile number. You can use it to sign in."
       },
       "birthdayModal": {
         "subtitle": "Add your birthday so your experience fits your age.",
@@ -1794,6 +1814,10 @@
     "unsupported_type": "That file type isn't supported.",
     "no_file": "Choose a file first.",
     "email_not_verified": "Verify this email address first.",
-    "failed_to_set_primary_email": "We couldn't change your primary email address."
+    "failed_to_set_primary_email": "We couldn't change your primary email address.",
+    "phone_already_exists": "That mobile number is already in use.",
+    "cannot_delete_last_contact": "You can't remove your only way to sign in. Add another mobile number or email address first.",
+    "phone_not_verified": "Verify this mobile number first.",
+    "sms_unavailable": "We couldn't send a text message right now. Please try again later."
   }
 }

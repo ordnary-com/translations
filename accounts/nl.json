@@ -160,7 +160,9 @@
       "passwordEntry": "Voer je wachtwoord in",
       "identifierLookup": "Wat is je e-mail?",
       "signIn": "Inloggen",
-      "mfaCodeEntry": "Voer je verificatiecode in"
+      "mfaCodeEntry": "Voer je verificatiecode in",
+      "loginCodeEntrySms": "Controleer je telefoon",
+      "editPhone": "Wat is je mobiele nummer?"
     },
     "descriptions": {
       "identifierLookup": "Voer je e-mail in om in te loggen op een Ordnary-account of om een nieuw account te maken.",
@@ -175,7 +177,11 @@
       "loginCodeEntry": "Om in te loggen, voer je de code in die we naar {identifier} hebben gestuurd. Je moet mogelijk je spam- of sociale mailmap controleren.",
       "recoveryCodeEntry": "We hebben een code naar {identifier} gestuurd. Voer die code in om je account te bevestigen.",
       "resetPassword": "Je gebruikt dit wachtwoord om in te loggen op je Ordnary-account. Gebruik minimaal 6 letters en cijfers.",
-      "mfaCodeEntry": "Voer de 6-cijferige code uit je verificatieapp in om verder te gaan."
+      "mfaCodeEntry": "Voer de 6-cijferige code uit je verificatieapp in om verder te gaan.",
+      "loginCodeEntrySms": "Om in te loggen, voer je de code in die we per sms naar {identifier} hebben gestuurd.",
+      "verifyPhoneCode": "Voer de 6-cijferige code in die we per sms naar {identifier} hebben gestuurd om je account te bevestigen.",
+      "recoveryCodeEntrySms": "We hebben een code per sms naar {identifier} gestuurd. Voer die code in om je account te bevestigen.",
+      "editPhone": "Voer het mobiele nummer in waarop je bereikbaar bent. Dit nummer wordt gebruikt voor login en accountbeheer en is niet zichtbaar voor het publiek."
     },
     "buttons": {
       "createNewAccount": "Maak nieuw account aan",
@@ -212,7 +218,9 @@
       "showPassword": "Wachtwoord tonen",
       "hidePassword": "Wachtwoord verbergen",
       "clearInput": "Invoer wissen",
-      "recoveryCode": "Herstelcode"
+      "recoveryCode": "Herstelcode",
+      "emailOrPhone": "Mobiel nummer of e-mail",
+      "phone": "Mobiel nummer"
     },
     "links": {
       "whyNeedBirthday": "Waarom moet ik mijn geboortedatum opgeven?",
@@ -221,7 +229,9 @@
       "noAccessEmail": "Heb je geen toegang meer tot dit e-mailadres?",
       "termsOfService": "Servicevoorwaarden",
       "privacyPolicy": "Privacybeleid",
-      "cookiePolicy": "Cookiebeleid"
+      "cookiePolicy": "Cookiebeleid",
+      "editPhone": "Mobiel nummer bewerken",
+      "noAccessPhone": "Heb je geen toegang meer tot dit nummer?"
     },
     "messages": {
       "nameHelp": "Als je je echte naam gebruikt, wordt het gemakkelijker om je account te herstellen als je de toegang verliest.",
@@ -247,7 +257,8 @@
       "emailInvalid": "Voer een geldig e-mailadres in.",
       "displayNameMin": "Weergavenaam moet minimaal 2 tekens lang zijn.",
       "resetTokenRequired": "Resettoken is verplicht.",
-      "verificationTokenRequired": "Verificatietoken is verplicht."
+      "verificationTokenRequired": "Verificatietoken is verplicht.",
+      "phoneInvalid": "Voer een geldig mobiel nummer in. Nummers uit een ander land hebben de landcode nodig, zoals +32."
     },
     "errors": {
       "invalidInput": "Ongeldige invoer.",
@@ -284,7 +295,8 @@
       "permanentEmailRequired": "Gebruik een vast e-mailadres.",
       "recoveryFileInvalid": "Dit herstelbestand werkt niet. Misschien is het vervangen door een nieuwer bestand of verwijderd.",
       "passkeyFailed": "Inloggen met een passkey is niet gelukt. Probeer het opnieuw of ga verder met je e-mailadres.",
-      "passwordTooWeak": "Kies een wachtwoord dat aan alle eisen hieronder voldoet."
+      "passwordTooWeak": "Kies een wachtwoord dat aan alle eisen hieronder voldoet.",
+      "registrationPhoneExists": "Er bestaat al een account met dit mobiele nummer."
     },
     "months": [
       "januari",
@@ -669,7 +681,15 @@
         "unverifiedNotice": "Verifieer eerst dit e-mailadres. Daarna kun je het als primair e-mailadres instellen.",
         "makePrimary": "Instellen als primair e-mailadres",
         "madePrimary": "Primair e-mailadres bijgewerkt",
-        "makePrimaryFailed": "We konden je primaire e-mailadres niet wijzigen."
+        "makePrimaryFailed": "We konden je primaire e-mailadres niet wijzigen.",
+        "emailOrPhoneLabel": "Mobiel nummer of e-mail",
+        "codeTitle": "Voer de bevestigingscode in",
+        "codeSubtitle": "Voer de 6-cijferige code in die we per sms naar {number} hebben gestuurd.",
+        "codeLabel": "Bevestigingscode",
+        "phoneAdded": "Mobiel nummer toegevoegd",
+        "deletePhone": "Mobiel nummer verwijderen",
+        "makePrimaryPhone": "Instellen als primair mobiel nummer",
+        "phonePrimaryNotice": "Dit is je primaire mobiele nummer. Je kunt het gebruiken om in te loggen."
       },
       "birthdayModal": {
         "subtitle": "Geef je geboortedatum op om te zorgen dat de ervaring aansluit op je leeftijd.",
@@ -1794,6 +1814,10 @@
     "unsupported_type": "Dat bestandstype wordt niet ondersteund.",
     "no_file": "Kies eerst een bestand.",
     "email_not_verified": "Verifieer eerst dit e-mailadres.",
-    "failed_to_set_primary_email": "We konden je primaire e-mailadres niet wijzigen."
+    "failed_to_set_primary_email": "We konden je primaire e-mailadres niet wijzigen.",
+    "phone_already_exists": "Dat mobiele nummer is al in gebruik.",
+    "cannot_delete_last_contact": "Je kunt je enige manier om in te loggen niet verwijderen. Voeg eerst een ander mobiel nummer of e-mailadres toe.",
+    "phone_not_verified": "Verifieer eerst dit mobiele nummer.",
+    "sms_unavailable": "We konden nu geen sms sturen. Probeer het later opnieuw."
   }
 }
