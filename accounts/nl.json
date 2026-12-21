@@ -199,7 +199,8 @@
       "useEmailCode": "Inloggen met e-mailcode",
       "signInWithPasskey": "Inloggen met een passkey",
       "useRecoveryCode": "Een herstelcode gebruiken",
-      "useAuthenticatorCode": "Je authenticator-app gebruiken"
+      "useAuthenticatorCode": "Je authenticator-app gebruiken",
+      "callMe": "Bel me liever"
     },
     "labels": {
       "name": "Naam",
@@ -247,7 +248,8 @@
       "invalidInput": "Ongeldige invoer.",
       "credentialsPrompt": "Om in te loggen, voer je het wachtwoord in dat hoort bij {identifier}.",
       "checkEmailPrompt": "Om in te loggen, voer je de code in die we naar {identifier} hebben gestuurd.",
-      "termsIntro": "Door op Voltooien te tikken, ga je akkoord met onze"
+      "termsIntro": "Door op Voltooien te tikken, ga je akkoord met onze",
+      "callingYou": "We bellen je nu…"
     },
     "validation": {
       "emailRequired": "E-mailadres is verplicht.",

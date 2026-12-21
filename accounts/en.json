@@ -199,7 +199,8 @@
       "useEmailCode": "Log in with an email code",
       "signInWithPasskey": "Sign in with a passkey",
       "useRecoveryCode": "Use a recovery code",
-      "useAuthenticatorCode": "Use your authenticator app"
+      "useAuthenticatorCode": "Use your authenticator app",
+      "callMe": "Call me instead"
     },
     "labels": {
       "name": "Name",
@@ -247,7 +248,8 @@
       "invalidInput": "Invalid input.",
       "credentialsPrompt": "To log in, enter the password associated with {identifier}.",
       "checkEmailPrompt": "To log in, enter the code we sent to {identifier}.",
-      "termsIntro": "By tapping Finish, you agree to our"
+      "termsIntro": "By tapping Finish, you agree to our",
+      "callingYou": "Calling you now…"
     },
     "validation": {
       "emailRequired": "Email address is required.",
