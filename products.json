@@ -3,5 +3,10 @@
     "name": "Ordnary ID (sign-in and Account Center)",
     "repository": "ordnary-com/identity",
     "path": "apps/accounts/locales"
+  },
+  "web": {
+    "name": "Ordnary website (ordnary.com)",
+    "repository": "ordnary-com/web",
+    "path": "apps/frontend/locales"
   }
 }

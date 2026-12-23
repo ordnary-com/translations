@@ -14,6 +14,7 @@ English is written in the products themselves and arrives here automatically. Ev
 | Folder | Product | Source |
 | --- | --- | --- |
 | [`accounts`](accounts) | Ordnary ID: signing in, signing up and the Account Center | [`ordnary-com/identity`](https://github.com/ordnary-com/identity), `apps/accounts/locales` |
+| [`web`](web) | The Ordnary website, ordnary.com | [`ordnary-com/web`](https://github.com/ordnary-com/web), `apps/frontend/locales` |
 
 Each folder has one file per language, named by its language code: `nl.json` for Dutch, `de.json` for German, and so on. `en.json` is the English source text. [`products.json`](products.json) lists which product each folder belongs to.
 

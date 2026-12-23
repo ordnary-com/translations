@@ -32,6 +32,13 @@ jobs:
           path: source/ordnary-com/identity
           sparse-checkout: apps/accounts/locales
 
+      - uses: actions/checkout@v4
+        with:
+          repository: ordnary-com/web
+          token: ${{ secrets.SOURCE_READ_TOKEN }}
+          path: source/ordnary-com/web
+          sparse-checkout: apps/frontend/locales
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
